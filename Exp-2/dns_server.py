@@ -48,4 +48,3 @@ while True:
 
     # Close this client connection
     client_socket.close()
-

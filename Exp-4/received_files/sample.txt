@@ -1,0 +1,66 @@
+TCP (Transmission Control Protocol) is a core Internet transport‑layer protocol that provides reliable, ordered, and error‑checked delivery of data between applications, using mechanisms like the three‑way handshake, acknowledgments, retransmissions, flow control, and congestion control.
+Overview
+TCP is one of the main protocols in the Internet Protocol Suite (TCP/IP). It ensures that data sent from one device arrives correctly and in sequence at another device. It operates at OSI Layer 4 (Transport Layer). 
+Wikipedia
+Wikipedia
+
+Key Characteristics
+Connection‑oriented: Requires a three‑way handshake (SYN → SYN‑ACK → ACK) before data transfer. 
+azion.com
+azion.com
+Reliable delivery: Uses acknowledgments and retransmissions to guarantee data arrives intact. 
+jumpcloud.com
+jumpcloud.com
+Ordered delivery: Sequence numbers ensure data is reassembled in the correct order. 
+GeeksforGeeks
+GeeksforGeeks
+Error checking: Checksum fields detect corrupted data. 
+phoenixNAP
+phoenixNAP
+Flow control: Window size prevents overwhelming the receiver. 
+azion.com
+azion.com
+Congestion control: Algorithms like slow start and fast recovery manage network load. 
+azion.com
+azion.com
+Full‑duplex: Both ends can send and receive simultaneously. 
+jumpcloud.com
+jumpcloud.com
+How TCP Works
+1. Connection Establishment (Three‑Way Handshake)
+Client sends SYN
+Server replies SYN‑ACK
+Client sends ACK
+Connection is established. 
+azion.com
+azion.com
+2. Data Transfer
+Data is split into segments with sequence numbers.
+Receiver sends ACKs for received segments.
+Missing or corrupted segments are retransmitted. 
+GeeksforGeeks
+GeeksforGeeks
+3. Connection Termination (Four‑Way Handshake)
+FIN → ACK → FIN → ACK
+Ensures both sides finish sending data cleanly. 
+GeeksforGeeks
+GeeksforGeeks
+When TCP Is Used
+Use TCP when you need:
+
+Guaranteed delivery
+Ordered data
+Error‑free transmission
+Long‑lived connections
+Applications like web browsing (HTTP/HTTPS), email (SMTP/IMAP), file transfer (FTP), remote administration (SSH). 
+Wikipedia
+Wikipedia
+When Not to Use TCP
+Use UDP instead when:
+
+Low latency is more important than reliability
+Some packet loss is acceptable (e.g., streaming, gaming)
+Broadcasting/multicasting is needed. 
+azion.com
+azion.com
+TCP remains fundamental to reliable Internet communication and underpins most modern networked applications.
