@@ -1,3 +1,4 @@
+
 import socket
 
 # Server IP address and port number
@@ -29,8 +30,10 @@ try:
 
 except ConnectionRefusedError:
     print("Error: DNS server is not running.")
+
 except OSError as error:
     print("Network error:", error)
+
 finally:
     # Close connection
     client_socket.close()

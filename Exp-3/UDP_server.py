@@ -1,3 +1,4 @@
+
 import socket
 
 # Create UDP socket
@@ -16,6 +17,7 @@ print("UDP Server is running...")
 print("Waiting for client messages...")
 
 while True:
+
     # Receive message and client address
     message, client_address = server_socket.recvfrom(1024)
 
@@ -24,4 +26,5 @@ while True:
 
     # Prepare and send response
     response = "Message received by UDP Server"
+
     server_socket.sendto(response.encode(), client_address)

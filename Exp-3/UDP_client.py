@@ -1,3 +1,4 @@
+
 import socket
 
 # Create UDP socket
@@ -12,6 +13,7 @@ server_address = ('127.0.0.1', 12345)
 print("UDP Client Started")
 
 while True:
+
     message = input("Enter message (exit to quit): ")
 
     if message.lower() == "exit":
@@ -22,6 +24,8 @@ while True:
 
     # Receive server response
     response, server = client_socket.recvfrom(1024)
+
     print("Server Response:", response.decode())
 
+# Close socket
 client_socket.close()

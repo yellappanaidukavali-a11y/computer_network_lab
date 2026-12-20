@@ -1,3 +1,4 @@
+
 import socket
 
 # Create a TCP socket
@@ -20,6 +21,7 @@ print("DNS Server is running...")
 print("Waiting for client connection...")
 
 while True:
+
     # Accept client connection
     client_socket, address = server_socket.accept()
     print("Connected to:", address)
@@ -39,6 +41,7 @@ while True:
 
     except socket.gaierror:
         response = "Error: Domain name could not be resolved."
+
     except UnicodeDecodeError:
         response = "Error: Invalid query received."
 
@@ -46,5 +49,5 @@ while True:
     client_socket.sendall(response.encode())
     print("Response sent:", response)
 
-    # Close this client connection
+    # Close client connection
     client_socket.close()
